@@ -1,0 +1,14 @@
+node_modules/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+
+# Local DSH state and OAuth secrets
+mcp-manager.json
+.dsh/
+
+# Build and coverage output
+dist/
+coverage/

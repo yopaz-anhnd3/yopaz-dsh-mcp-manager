@@ -1,0 +1,59 @@
+{
+  "name": "yopaz-dsh-mcp-manager",
+  "description": "Trình quản lý máy chủ MCP cho DeepSeek Harness",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    ".codex-plugin",
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "deepseek",
+    "mcp",
+    "model-context-protocol",
+    "oauth",
+    "stdio",
+    "dsh-plugin",
+    "cordis"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yopaz-anhnd3/yopaz-dsh-mcp-manager.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yopaz-anhnd3/yopaz-dsh-mcp-manager/issues"
+  },
+  "homepage": "https://github.com/yopaz-anhnd3/yopaz-dsh-mcp-manager#readme",
+  "engines": {
+    "node": ">=22.19"
+  },
+  "scripts": {
+    "check": "node --check lib/index.js && node --check lib/client.js"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    },
+    "bundle": {
+    "patch": "./cordis.patch.yml"
+    }
+  }
+}

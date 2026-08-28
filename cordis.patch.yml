@@ -1,3 +1,5 @@
-# Bundle registration is managed by `dsh plugin add` through the profile's
-# `dsh.profile.bundles`; this patch intentionally has no insert entries.
-[]
+# The package is installed as a profile dependency. This patch adds its host
+# entry to the composed Loader tree exactly once.
+- insert:
+    - id: yopaz-mcp-manager
+      name: 'yopaz-dsh-mcp-manager'

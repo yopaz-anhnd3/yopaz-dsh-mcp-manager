@@ -49,7 +49,7 @@ cd yopaz-dsh-mcp-manager
 }
 ```
 
-Sau đó cài dependency, khởi động lại profile web và tải lại giao diện. Khi cài bằng `dsh plugin add`, DSH tự đăng ký plugin trong `dsh.profile.bundles`.
+Sau đó cài dependency, khởi động lại profile web và tải lại giao diện. Khi cài bằng `dsh plugin add`, patch của plugin sẽ đăng ký host entry trong Loader tree.
 
 Kiểm tra trước khi đóng gói:
 

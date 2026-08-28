@@ -49,7 +49,7 @@ cd yopaz-dsh-mcp-manager
 }
 ```
 
-Sau đó cài dependency, khởi động lại profile web và tải lại giao diện. Plugin tự đăng ký tab MCP thông qua `cordis.patch.yml`.
+Sau đó cài dependency, khởi động lại profile web và tải lại giao diện. Khi cài bằng `dsh plugin add`, DSH tự đăng ký plugin trong `dsh.profile.bundles`.
 
 Kiểm tra trước khi đóng gói:
 

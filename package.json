@@ -13,7 +13,6 @@
     ".codex-plugin",
     "lib/index.js",
     "lib/client.js",
-    "cordis.patch.yml",
     "README.md",
     "LICENSE",
     "assets"
@@ -52,8 +51,6 @@
         "@deepseek-ai/dsh-client-ui-settings"
       ]
     },
-    "bundle": {
-    "patch": "./cordis.patch.yml"
-    }
+    "bundle": {}
   }
 }

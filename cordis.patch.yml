@@ -1,6 +1,3 @@
-# The MCP Manager bundle patch: activates the plugin row in any profile
-# that installs this package (via `dsh plugin --profile <name> add ...`).
-# The user's own cordis.patch.yml may still override or disable this row by id.
-- insert:
-    - id: yopaz-mcp-manager
-      name: 'yopaz-dsh-mcp-manager'
+# Bundle registration is managed by `dsh plugin add` through the profile's
+# `dsh.profile.bundles`; keeping this patch empty prevents duplicate entries.
+[]

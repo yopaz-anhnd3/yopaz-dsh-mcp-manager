@@ -1,0 +1,28 @@
+{
+  "name": "yopaz-dsh-mcp-manager",
+  "description": "Quản lý máy chủ MCP HTTP, OAuth và stdio trong DeepSeek Harness với giao diện tiếng Việt.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Yopaz"
+  },
+  "repository": "https://github.com/yopaz-anhnd3/yopaz-dsh-mcp-manager",
+  "license": "MIT",
+  "keywords": ["dsh", "mcp", "oauth", "stdio"],
+  "interface": {
+    "displayName": "Trình quản lý MCP DSH (Tiếng Việt)",
+    "shortDescription": "Quản lý máy chủ MCP HTTP, OAuth và stdio.",
+    "longDescription": "Thêm, chỉnh sửa, xác thực và cô lập máy chủ MCP theo workspace trong DeepSeek Harness.",
+    "developerName": "Yopaz",
+    "websiteURL": "https://github.com/yopaz-anhnd3/yopaz-dsh-mcp-manager",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "brandColor": "#2563EB",
+    "defaultPrompt": [
+      "Thêm một máy chủ MCP mới",
+      "Kiểm tra trạng thái các máy chủ MCP",
+      "Cấu hình MCP riêng cho workspace này"
+    ],
+    "logo": "./assets/yopaz-logo.png",
+    "logoDark": "./assets/yopaz-logo.png"
+  }
+}
